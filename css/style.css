@@ -1,0 +1,73 @@
+.calc-box{
+    font-family: "Playwrite US Trad Guides", cursive;
+    box-shadow: 0px 0px 7px 1px black;
+    width: 300px;
+    width: fit-content;
+    background-color: rgb(223, 223, 220);
+    padding: 13px;
+    border-radius: 15px;
+    margin: 3px;
+}
+.text-num{
+    font-size: 20px;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    width: 280px;
+      height: 65px;
+    overflow-x:auto;
+ box-shadow: 3px 3px 2px 0px black;
+   background-color: white;
+   border: 1px black solid;
+}
+
+.calc-box .boor{
+    border-radius: 10px;
+    width: 70px;
+    height: 35px;
+    background-color:black;
+    margin-bottom: 10px;
+    box-shadow: 3px 3px 2px 0px rgb(95, 93, 93);
+     /* box-shadow: 2px 2px 2px 0px #fff inset; */
+
+}
+
+.calc-box button{
+ box-shadow: 3px 3px 2px 1px black;
+    margin: 5px;
+    width: 60px ;
+    height: 35px;
+    background-color: rgb(216, 216, 213);
+    color: black;
+    border: 1px white solid;
+    border-radius: 7px;
+font-weight: 900;
+ 
+}
+
+.calc-box button:hover{
+        background-color:black;
+        color: beige;
+       
+
+}
+.calc-box .equals{
+    color: black !important ;
+    font-weight: 900;
+ 
+}
+.calc-box .equals:hover{
+    background-color: beige !important ;
+   
+ 
+}
+.calc-box .clear{
+    background-color: rgb(181, 3, 3) !important;
+}
+.calc-box .clear:hover{
+    color: #000;
+    background-color: rgb(216, 5, 5) !important;
+}
